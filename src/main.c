@@ -35,5 +35,6 @@ int main(int argc, char *argv[]) {
     write_log_with_tag(LOG_OK, "Main", "SD-Bus handler",
                 "SD-Bus event loop has been successfully created.");
 
-    connect_to_dbus(system_bus, user_bus, event_loop);
+    connect_to_dbus(&system_bus, &user_bus, event_loop);
+    subscribe_signals(system_bus, user_bus, event_loop);
 }
