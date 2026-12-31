@@ -12,4 +12,6 @@ add_executable(flakewm_auto_rotate
     src/utils/log/ansi_escape_code_def.h
     src/utils/log/log.h
     src/utils/log/log.c
+    src/utils/halt/halt.h
+    src/utils/halt/halt.c
 )
