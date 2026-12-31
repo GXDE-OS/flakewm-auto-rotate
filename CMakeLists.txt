@@ -9,4 +9,7 @@ set(CMAKE_C_STANDARD 17)
 
 add_executable(flakewm_auto_rotate
     src/main.c
+    src/utils/log/ansi_escape_code_def.h
+    src/utils/log/log.h
+    src/utils/log/log.c
 )

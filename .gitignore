@@ -701,4 +701,8 @@ flycheck_*.el
 # network security
 /network-security.data
 
-
+# ---> Project
+# Preference override
+!src/utils/log/ansi_escape_code_def.h
+!src/utils/log/log.h
+!src/utils/log/log.c
