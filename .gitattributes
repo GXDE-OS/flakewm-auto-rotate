@@ -1,0 +1,2 @@
+# Ignore git hooks in .husky.
+.husky/* linguist-vendored
