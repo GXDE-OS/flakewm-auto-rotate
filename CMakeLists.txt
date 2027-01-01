@@ -13,6 +13,8 @@ pkg_check_modules(SYSTEMD REQUIRED IMPORTED_TARGET libsystemd)
 
 add_executable(flakewm_auto_rotate
     src/main.c
+    src/check_runner/check_runner.h
+    src/check_runner/check_runner.c
     src/dbus_handler/dbus_handler.h
     src/dbus_handler/dbus_handler.c
     src/definitions/definitions.h
